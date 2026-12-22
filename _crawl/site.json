@@ -1,0 +1,683 @@
+{
+ "pages": {
+  "https://srisairamahospital.com/": {
+   "slug": "home",
+   "title": "Sri Sai Rama Hospital Rajahmundry | Multispeciality Care",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "Best Hospital in Rajahmundry offering expert healthcare by Dr. Raja Sekhar Reddy Ravuri, advanced diagnostics, emergency care, and treatments.",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "website",
+    "og:title": "Sri Sai Rama Hospital Rajahmundry | Multispeciality Care",
+    "og:description": "Best Hospital in Rajahmundry offering expert healthcare by Dr. Raja Sekhar Reddy Ravuri, advanced diagnostics, emergency care, and treatments.",
+    "og:url": "https://srisairamahospital.com/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-06-17T06:30:56+00:00",
+    "article:published_time": "2026-03-03T05:32:41+00:00",
+    "article:modified_time": "2026-06-17T06:30:56+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Sri Sai Rama Hospital Rajahmundry | Multispeciality Care",
+    "twitter:description": "Best Hospital in Rajahmundry offering expert healthcare by Dr. Raja Sekhar Reddy Ravuri, advanced diagnostics, emergency care, and treatments.",
+    "twitter:label1": "Written by",
+    "twitter:data1": "pardhuravuri0@gmail.com",
+    "twitter:label2": "Time to read",
+    "twitter:data2": "4 minutes",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000023178-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2-227x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2-768x1013.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team1.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team5.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team6.jpg"
+   ]
+  },
+  "https://srisairamahospital.com/hello-world/": {
+   "slug": "hello-world",
+   "title": "Hello world! \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing!",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Hello world! \u00bb",
+    "og:description": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing!",
+    "og:url": "https://srisairamahospital.com/hello-world/",
+    "og:site_name": "https://srisairamahospital.com",
+    "article:section": "Uncategorized",
+    "article:published_time": "2026-02-25T06:22:23+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Hello world! \u00bb",
+    "twitter:description": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing!",
+    "twitter:label1": "Written by",
+    "twitter:data1": "pardhuravuri0@gmail.com",
+    "twitter:label2": "Time to read",
+    "twitter:data2": "Less than a minute",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    },
+    {
+     "action": "https://srisairamahospital.com/wp-comments-post.php",
+     "method": "post",
+     "id": "commentform",
+     "fields": [
+      {
+       "tag": "input",
+       "type": "text",
+       "name": "author",
+       "placeholder": null,
+       "required": true
+      },
+      {
+       "tag": "input",
+       "type": "text",
+       "name": "email",
+       "placeholder": null,
+       "required": true
+      },
+      {
+       "tag": "input",
+       "type": "text",
+       "name": "url",
+       "placeholder": null,
+       "required": false
+      },
+      {
+       "tag": "textarea",
+       "type": null,
+       "name": "comment",
+       "placeholder": null,
+       "required": true
+      },
+      {
+       "tag": "input",
+       "type": "checkbox",
+       "name": "wp-comment-cookies-consent",
+       "placeholder": null,
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "comment_post_ID",
+       "placeholder": null,
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "comment_parent",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://secure.gravatar.com/avatar/777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb?s=50&d=mm&r=g",
+    "https://secure.gravatar.com/avatar/8e1606e6fba450a9362af43874c1b2dfad34c782e33d0a51e1b46c18a2a567dd?s=100&d=mm&r=g",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png"
+   ]
+  },
+  "https://srisairamahospital.com/meet-our-doctors/": {
+   "slug": "meet-our-doctors",
+   "title": "MEET OUR DOCTORS \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "Home > Doctors",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "MEET OUR DOCTORS \u00bb",
+    "og:description": "Home > Doctors",
+    "og:url": "https://srisairamahospital.com/meet-our-doctors/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-03-15T18:52:30+00:00",
+    "article:published_time": "2026-03-15T18:23:42+00:00",
+    "article:modified_time": "2026-03-15T18:52:30+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "MEET OUR DOCTORS \u00bb",
+    "twitter:description": "Home > Doctors",
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-1-1.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-268x300.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-768x860.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-914x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-268x300.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-768x860.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-914x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-268x300.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-768x860.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-914x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1.jpg"
+   ]
+  },
+  "https://srisairamahospital.com/contact-us/": {
+   "slug": "contact-us",
+   "title": "CONTACT US \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "We are here to assist you with appointments, emergency services, and general inquiries. Feel free to contact us through any of the following methods.",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "CONTACT US \u00bb",
+    "og:description": "We are here to assist you with appointments, emergency services, and general inquiries. Feel free to contact us through any of the following methods.",
+    "og:url": "https://srisairamahospital.com/contact-us/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-03-11T12:53:17+00:00",
+    "article:published_time": "2026-03-03T13:07:06+00:00",
+    "article:modified_time": "2026-03-11T12:53:17+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "CONTACT US \u00bb",
+    "twitter:description": "We are here to assist you with appointments, emergency services, and general inquiries. Feel free to contact us through any of the following methods.",
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png"
+   ]
+  },
+  "https://srisairamahospital.com/service/": {
+   "slug": "service",
+   "title": "SERVICE \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "Home > Services",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "SERVICE \u00bb",
+    "og:description": "Home > Services",
+    "og:url": "https://srisairamahospital.com/service/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-03-05T14:02:32+00:00",
+    "og:image": "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg",
+    "og:image:secure_url": "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg",
+    "og:image:width": "800",
+    "og:image:height": "800",
+    "og:image:alt": "SERVICE",
+    "og:image:type": "image/jpeg",
+    "article:published_time": "2026-03-03T13:40:03+00:00",
+    "article:modified_time": "2026-03-05T14:02:32+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "SERVICE \u00bb",
+    "twitter:description": "Home > Services",
+    "twitter:image": "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg",
+    "twitter:label1": "Time to read",
+    "twitter:data1": "3 minutes",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team1.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team5.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/team6.jpg"
+   ]
+  },
+  "https://srisairamahospital.com/about-us/": {
+   "slug": "about-us",
+   "title": "ABOUT US \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "description": "Home > About Us",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "ABOUT US \u00bb",
+    "og:description": "Home > About Us",
+    "og:url": "https://srisairamahospital.com/about-us/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-03-03T13:02:46+00:00",
+    "og:image": "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg",
+    "og:image:secure_url": "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg",
+    "og:image:width": "1920",
+    "og:image:height": "1280",
+    "og:image:alt": "ABOUT US",
+    "og:image:type": "image/jpeg",
+    "article:published_time": "2026-03-03T06:31:01+00:00",
+    "article:modified_time": "2026-03-03T13:02:46+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "ABOUT US \u00bb",
+    "twitter:description": "Home > About Us",
+    "twitter:image": "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg",
+    "twitter:label1": "Time to read",
+    "twitter:data1": "1 minute",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-150x150.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-300x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1024x683.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1536x1024.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-300x200.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-768x512.jpg",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc.jpg"
+   ]
+  },
+  "https://srisairamahospital.com/metform-form/new-form-1773052686/": {
+   "slug": "metform-form__new-form-1773052686",
+   "title": "New Form # 1773052686 \u00bb",
+   "meta": {
+    "description": "Simple Contact Form ${ parent.decodeEntities(`First Name`) } * { parent.activateValidation({\"message\":\"This field is",
+    "robots": "noindex,nofollow",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "New Form # 1773052686 \u00bb",
+    "og:description": "Simple Contact Form ${ parent.decodeEntities(`First Name`) } * { parent.activateValidation({\"message\":\"This field is",
+    "og:url": "https://srisairamahospital.com/metform-form/new-form-1773052686/",
+    "og:site_name": "https://srisairamahospital.com",
+    "og:updated_time": "2026-03-24T06:13:47+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "New Form # 1773052686 \u00bb",
+    "twitter:description": "Simple Contact Form ${ parent.decodeEntities(`First Name`) } * { parent.activateValidation({\"message\":\"This field is",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+    "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+   },
+   "forms": [],
+   "images": []
+  },
+  "https://srisairamahospital.com/category/uncategorized/": {
+   "slug": "category__uncategorized",
+   "title": "Uncategorized \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Uncategorized \u00bb",
+    "og:url": "https://srisairamahospital.com/category/uncategorized/",
+    "og:site_name": "https://srisairamahospital.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Uncategorized \u00bb",
+    "twitter:label1": "Posts",
+    "twitter:data1": "1",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png"
+   ]
+  },
+  "https://srisairamahospital.com/author/pardhuravuri0gmail-com/": {
+   "slug": "author__pardhuravuri0gmail-com",
+   "title": "pardhuravuri0@gmail.com \u00bb",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover",
+    "robots": "follow, noindex",
+    "og:locale": "en_US",
+    "og:type": "profile",
+    "og:title": "pardhuravuri0@gmail.com \u00bb",
+    "og:url": "https://srisairamahospital.com/author/pardhuravuri0gmail-com/",
+    "og:site_name": "https://srisairamahospital.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "pardhuravuri0@gmail.com \u00bb",
+    "twitter:label1": "Name",
+    "twitter:data1": "pardhuravuri0@gmail.com",
+    "twitter:label2": "Posts",
+    "twitter:data2": "1",
+    "generator": "Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   },
+   "forms": [
+    {
+     "action": "https://srisairamahospital.com/",
+     "method": "get",
+     "id": null,
+     "fields": [
+      {
+       "tag": "input",
+       "type": "search",
+       "name": "s",
+       "placeholder": "Start typing to search",
+       "required": false
+      },
+      {
+       "tag": "input",
+       "type": "hidden",
+       "name": "ct_post_type",
+       "placeholder": null,
+       "required": false
+      }
+     ]
+    }
+   ],
+   "images": [
+    "https://secure.gravatar.com/avatar/777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb?s=120&d=mm&r=g",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png",
+    "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png"
+   ]
+  }
+ },
+ "images": {
+  "https://secure.gravatar.com/avatar/777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb?s=120&d=mm&r=g": "777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb",
+  "https://secure.gravatar.com/avatar/777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb?s=50&d=mm&r=g": "457d8b_777b8d7c3ad7f80b520d151e9571ea70b145b5dfcea1916c6ef2d116834495eb",
+  "https://secure.gravatar.com/avatar/8e1606e6fba450a9362af43874c1b2dfad34c782e33d0a51e1b46c18a2a567dd?s=100&d=mm&r=g": "8e1606e6fba450a9362af43874c1b2dfad34c782e33d0a51e1b46c18a2a567dd",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883-253x300.png": "1000022883-253x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/1000022883.png": "1000022883.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/1000023178-150x150.png": "1000023178-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-150x150.png": "Partner1-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1-300x300.png": "Partner1-300x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner1.png": "Partner1.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-150x150.png": "Partner2-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2-300x300.png": "Partner2-300x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner2.png": "Partner2.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-150x150.png": "Partner3-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3-300x300.png": "Partner3-300x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner3.png": "Partner3.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-150x150.png": "Partner4-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4-300x300.png": "Partner4-300x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner4.png": "Partner4.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-150x150.png": "Partner5-150x150.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5-300x300.png": "Partner5-300x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Partner5.png": "Partner5.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-1-1.png": "ERR HTTP Error 404: Not Found",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2-227x300.png": "Untitled-design-2-227x300.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2-768x1013.png": "Untitled-design-2-768x1013.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/Untitled-design-2.png": "Untitled-design-2.png",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1024x683.jpg": "doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1536x1024.jpg": "doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-300x200.jpg": "doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-768x512.jpg": "doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc.jpg": "doctor-and-patient-looking-at-jaw-x-ray-at-dentist-2023-05-25-22-58-11-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1024x683.jpg": "doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1536x1024.jpg": "doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-300x200.jpg": "doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-768x512.jpg": "doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc.jpg": "doctor-and-patient-sitting-and-talking-at-medical-2023-03-07-01-27-32-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-1024x683.jpg": "doctor-lab-ice-f-2022-01-19-00-12-59-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-1536x1024.jpg": "doctor-lab-ice-f-2022-01-19-00-12-59-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-300x200.jpg": "doctor-lab-ice-f-2022-01-19-00-12-59-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc-768x512.jpg": "doctor-lab-ice-f-2022-01-19-00-12-59-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-lab-ice-f-2022-01-19-00-12-59-utc.jpg": "doctor-lab-ice-f-2022-01-19-00-12-59-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1024x683.jpg": "doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1536x1024.jpg": "doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-300x200.jpg": "doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-768x512.jpg": "doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc.jpg": "doctor-radiologist-help-to-patient-sit-after-proce-2022-06-24-14-16-58-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1024x683.jpg": "doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1536x1024.jpg": "doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-300x200.jpg": "doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-768x512.jpg": "doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc.jpg": "doctor-supporting-a-sick-patient-before-medical-pr-2022-06-24-14-16-59-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1024x683.jpg": "female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1536x1024.jpg": "female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-300x200.jpg": "female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-768x512.jpg": "female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg": "female-ent-doctor-and-patient-in-office-ear-exam-2021-08-29-07-38-46-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1024x683.jpg": "happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1024x683.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1536x1024.jpg": "happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-1536x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-300x200.jpg": "happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-300x200.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-768x512.jpg": "happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc-768x512.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc.jpg": "happy-beautiful-mother-and-little-baby-on-medical-2022-02-02-03-57-17-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-268x300.jpg": "happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-268x300.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-768x860.jpg": "happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-768x860.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-914x1024.jpg": "happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc-914x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc.jpg": "happy-middle-aged-woman-doctor-sitting-at-the-desk-2022-07-06-23-03-01-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-268x300.jpg": "portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-268x300.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-768x860.jpg": "portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-768x860.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-914x1024.jpg": "portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc-914x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc.jpg": "portrait-of-a-beautiful-happy-female-doctor-standi-2022-02-17-20-03-41-utc.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-268x300.jpg": "portrait-of-young-happy-doctor-in-the-doctor-s-off1-268x300.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-768x860.jpg": "portrait-of-young-happy-doctor-in-the-doctor-s-off1-768x860.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1-914x1024.jpg": "portrait-of-young-happy-doctor-in-the-doctor-s-off1-914x1024.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/portrait-of-young-happy-doctor-in-the-doctor-s-off1.jpg": "portrait-of-young-happy-doctor-in-the-doctor-s-off1.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/team1.jpg": "team1.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/team4.jpg": "team4.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/team5.jpg": "team5.jpg",
+  "https://srisairamahospital.com/wp-content/uploads/2026/03/team6.jpg": "team6.jpg"
+ }
+}

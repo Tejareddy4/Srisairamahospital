@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /inc/
+Disallow: /cache/
+
+Sitemap: https://srisairamahospital.com/sitemap.xml

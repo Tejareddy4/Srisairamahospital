@@ -1,0 +1,113 @@
+<?php
+// Reusable page blocks. All text goes through t(); all links through url() so they stay in the current language.
+
+function services_grid(?string $exclude = null, array $only = []): void {
+    $list = $only ? array_intersect_key(SERVICES, array_flip($only)) : SERVICES;
+    if ($exclude) unset($list[$exclude]); ?>
+    <div class="dept-grid">
+      <?php foreach ($list as $slug => $s): ?>
+        <a class="dept" href="<?= url("/services/$slug/") ?>">
+          <span class="dept-ic"><?= icon($slug) ?></span>
+          <span class="dept-txt">
+            <strong><?= et($s['name']) ?></strong>
+            <small><?= et($s['short']) ?></small>
+          </span>
+          <?= icon('arrow', 'ic dept-go') ?>
+        </a>
+      <?php endforeach; ?>
+    </div>
+<?php }
+
+function quick_actions(): void { ?>
+    <div class="quick">
+      <a class="q q-red" href="tel:<?= PHONE_RAW ?>"><?= icon('emergency-care') ?><span><?= et('Emergency') ?><small><?= et('Call 24×7') ?></small></span></a>
+      <a class="q" href="<?= url('/contact-us/') ?>#appointment"><?= icon('calendar') ?><span><?= et('Book visit') ?><small><?= et('Quick confirmation') ?></small></span></a>
+      <a class="q" href="<?= url('/health-packages/') ?>"><?= icon('clipboard') ?><span><?= et('Health checkup') ?><small><?= et('From') ?> <?= inr(PACKAGES[0]['price']) ?></small></span></a>
+      <a class="q" href="<?= url('/doctors/') ?>"><?= icon('doctor') ?><span><?= et('Find a doctor') ?><small><?= et('Our specialists') ?></small></span></a>
+    </div>
+<?php }
+
+function steps(): void { ?>
+    <ol class="steps">
+      <li><span>1</span><div><strong><?= et('Choose a department') ?></strong><p><?= et('Pick a service or tell us your symptoms.') ?></p></div></li>
+      <li><span>2</span><div><strong><?= et('Send your details') ?></strong><p><?= et('Fill the form — it opens WhatsApp with your request ready.') ?></p></div></li>
+      <li><span>3</span><div><strong><?= et('Get confirmation') ?></strong><p><?= et('Our team confirms your time slot within minutes.') ?></p></div></li>
+    </ol>
+<?php }
+
+function packages_grid(): void { ?>
+    <div class="packages">
+      <?php foreach (PACKAGES as $p): $feat = !empty($p['featured']); ?>
+        <article class="pkg<?= $feat ? ' pkg-featured' : '' ?>">
+          <?php if ($feat): ?><span class="badge"><?= et('Most chosen') ?></span><?php endif; ?>
+          <h3><?= et($p['name']) ?></h3>
+          <p class="price"><?= inr($p['price']) ?></p>
+          <p class="pkg-tag"><?= et($p['tag']) ?></p>
+          <ul class="ticks"><?php foreach ($p['items'] as $i): ?><li><?= icon('check') ?><?= et($i) ?></li><?php endforeach; ?></ul>
+          <a class="btn <?= $feat ? 'btn-accent' : 'btn-outline' ?>" href="<?= e(wa_link(t('Hello, I want to book the {pkg}.', ['{pkg}' => t($p['name']) . ' (' . inr($p['price']) . ')']))) ?>" target="_blank" rel="noopener"><?= icon('whatsapp') ?><?= et('Book on WhatsApp') ?></a>
+        </article>
+      <?php endforeach; ?>
+    </div>
+<?php }
+
+function reviews_block(): void {
+    $g = google_reviews();
+    $items = $g && $g['reviews'] ? array_map(fn($r) => [$r['author'], $r['text'], $r['rating'], $r['time']], $g['reviews'])
+                                 : array_map(fn($t) => [$t[0], $t[1], 5, t('Patient')], TESTIMONIALS); ?>
+    <section class="section reviews" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><?= et('Patient reviews') ?></p>
+            <h2><?= et('What patients in Rajahmundry say about us') ?></h2>
+          </div>
+          <?php if ($g): ?>
+            <p class="rating"><strong><?= number_format($g['rating'], 1) ?></strong>
+              <span class="stars"><?= str_repeat(icon('star'), 5) ?></span>
+              <small><?= (int)$g['count'] ?> <?= et('Google reviews') ?></small></p>
+          <?php endif; ?>
+        </div>
+        <div class="review-track">
+          <?php foreach ($items as [$name, $text, $stars, $meta]): ?>
+            <figure class="review">
+              <div class="stars" role="img" aria-label="<?= (int)$stars ?>/5"><?= str_repeat(icon('star'), (int)$stars) ?></div>
+              <blockquote lang="en"><?= e(mb_strimwidth($text, 0, 320, '…')) ?></blockquote>
+              <figcaption><span class="avatar" aria-hidden="true"><?= e(mb_substr($name, 0, 1)) ?></span><span><strong><?= e($name) ?></strong><small><?= e($meta) ?></small></span></figcaption>
+            </figure>
+          <?php endforeach; ?>
+        </div>
+        <p class="center">
+          <a class="btn btn-outline" href="<?= e(review_link()) ?>" target="_blank" rel="noopener"><?= icon('star') ?><?= et('Write a Google review') ?></a>
+          <?php if ($g): ?><a class="btn-link" href="<?= e($g['url']) ?>" target="_blank" rel="noopener"><?= et('See all reviews on Google') ?></a><?php endif; ?>
+        </p>
+      </div>
+    </section>
+<?php }
+
+// Appointment form: opens WhatsApp with a prefilled message — no patient data stored on the server.
+// FORMS TBD: replace data-wa-appointment with a POST handler + email/CRM once the team decides.
+function appointment_form(string $preselect = ''): void { ?>
+    <form class="form" id="appointment" data-wa-appointment novalidate
+          data-l-title="<?= et('Appointment request — Sri Sai Rama Hospital') ?>" data-l-name="<?= et('Name') ?>" data-l-phone="<?= et('Mobile') ?>"
+          data-l-dept="<?= et('Department') ?>" data-l-date="<?= et('Preferred date') ?>" data-l-msg="<?= et('Message') ?>">
+      <h3 class="form-title field-full"><?= et('Request an appointment') ?></h3>
+      <div class="field"><label for="f-name"><?= et('Full name') ?> *</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-phone"><?= et('Mobile number') ?> *</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+\s\-]{10,15}" required></div>
+      <div class="field"><label for="f-dept"><?= et('Department') ?></label>
+        <select id="f-dept" name="department">
+          <option value=""><?= et('Not sure / General') ?></option>
+          <?php foreach (SERVICES as $slug => $s): ?><option<?= $slug === $preselect ? ' selected' : '' ?>><?= et($s['name']) ?></option><?php endforeach; ?>
+        </select>
+      </div>
+      <div class="field"><label for="f-date"><?= et('Preferred date') ?></label><input id="f-date" name="date" type="date" min="<?= date('Y-m-d') ?>"></div>
+      <div class="field field-full"><label for="f-msg"><?= et('Symptoms / message') ?></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+      <button class="btn btn-wa field-full" type="submit"><?= icon('whatsapp') ?><?= et('Send request on WhatsApp') ?></button>
+      <p class="form-note field-full"><?= et('Prefer a call?') ?> <a href="tel:<?= PHONE_RAW ?>"><?= PHONE ?></a></p>
+    </form>
+<?php }
+
+function faq_list(array $faqs): void {
+    foreach ($faqs as [$q, $a]): ?>
+      <details class="faq"><summary><?= et($q) ?></summary><p><?= et($a) ?></p></details>
+<?php endforeach;
+}

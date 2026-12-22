@@ -1,0 +1,65 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+ErrorDocument 404 /404.php
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Force HTTPS + non-www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+# Block internals
+RewriteRule ^(inc|cache|lang)(/|$) - [F,L]
+RewriteRule ^config\.php$ - [F,L]
+
+# 301s from old WordPress URLs (keeps existing Google rankings)
+RewriteRule ^service/?$ /services/ [R=301,L]
+RewriteRule ^meet-our-doctors/?$ /doctors/ [R=301,L]
+RewriteRule ^metform-form/ /contact-us/ [R=301,L]
+RewriteRule ^(hello-world|category|author|wp-content|wp-admin|wp-login\.php|feed)(/.*)?$ / [R=301,L]
+RewriteRule ^(page-sitemap|post-sitemap|sitemap_index|wp-sitemap)\.xml$ /sitemap.xml [R=301,L]
+
+# Direct /page.php or /index.php requests -> clean URL (one canonical URL per page)
+RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([a-z0-9-]+)\.php[\s?] [NC]
+RewriteCond %1 !^(sitemap|404)$
+RewriteRule ^ /%1/ [R=301,L]
+
+# Add trailing slash to clean URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)?)$ /$1/ [R=301,L]
+
+# Language routes: /te/... and /hi/... serve the same PHP files; functions.php reads the prefix from REQUEST_URI
+RewriteRule ^(te|hi)$ /$1/ [R=301,L]
+RewriteRule ^(te|hi)/$ index.php [L]
+RewriteRule ^(te|hi)/services/([a-z0-9-]+)/$ service.php?slug=$2 [L,QSA]
+RewriteCond %{DOCUMENT_ROOT}/$2.php -f
+RewriteRule ^(te|hi)/([a-z0-9-]+)/$ $2.php [L]
+
+# Routes
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^services/([a-z0-9-]+)/$ service.php?slug=$1 [L,QSA]
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^([a-z0-9-]+)/$ $1.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(self), geolocation=()"
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+<FilesMatch "\.(webp|png|jpg|svg|ico|css|js|woff2)$">
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/xml text/xml image/svg+xml application/json
+</IfModule>
