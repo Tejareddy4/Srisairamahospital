@@ -1,6 +1,8 @@
 <?php
 /** @var array $page title, desc, path (English path), crumbs?, h1?, lead?, schema?, noindex? — text already translated */
 $L = lang();
+// Demo/staging copies (any host other than the live domain) must never be indexed.
+if (strcasecmp(preg_replace('/^www\./i', '', $_SERVER['HTTP_HOST'] ?? ''), parse_url(SITE_URL, PHP_URL_HOST)) !== 0) $page['noindex'] = true;
 $canonical = abs_url(url($page['path']));
 $cssV = filemtime(__DIR__ . '/../assets/css/style.css');
 $jsV  = filemtime(__DIR__ . '/../assets/js/main.js');
@@ -48,7 +50,12 @@ $fonts = ['en' => '', 'te' => '&family=Noto+Sans+Telugu:wght@400;600;700', 'hi' 
     <span class="tb-info"><?= icon('clock') ?><?= et('OPD: Mon – Sat, 9 AM – 9 PM') ?></span>
     <a class="tb-info" href="mailto:<?= e(EMAIL) ?>"><?= icon('mail') ?><?= e(EMAIL) ?></a>
     <span class="tb-info"><?= icon('shield') ?><?= et('NABH accredited hospital') ?></span>
-    <a class="tb-emg" href="tel:<?= PHONE_RAW ?>"><span class="dot" aria-hidden="true"></span><?= et('24×7 Emergency') ?> <strong><?= PHONE ?></strong></a>
+    <a class="tb-emg" href="tel:<?= PHONE_RAW ?>"><span class="dot" aria-hidden="true"></span><span class="tb-emg-l"><?= et('24×7 Emergency') ?></span> <strong><?= PHONE ?></strong></a>
+    <div class="langs" role="group" aria-label="<?= et('Language') ?>">
+      <?php foreach (LANGS as $code => $l): ?>
+        <a href="<?= e(url($page['path'], $code)) ?>" hreflang="<?= $code ?>" lang="<?= $code ?>" title="<?= e($l['label']) ?>"<?= $code === $L ? ' aria-current="true"' : '' ?>><?= e($l['short']) ?></a>
+      <?php endforeach; ?>
+    </div>
   </div>
 </div>
 
@@ -56,7 +63,7 @@ $fonts = ['en' => '', 'te' => '&family=Noto+Sans+Telugu:wght@400;600;700', 'hi' 
   <div class="wrap header-in">
     <a class="brand" href="<?= url('/') ?>" aria-label="<?= et('Sri Sai Rama Hospital') ?> — <?= et('Home') ?>">
       <img src="/assets/img/logo.webp" width="44" height="52" alt="">
-      <span><strong><?= et('Sri Sai Rama') ?></strong><small><?= et('Hospital · Rajahmundry') ?></small></span>
+      <span><strong><?= et('Sri Sai Rama Hospital') ?></strong><small><?= et('Rajahmundry') ?></small></span>
     </a>
 
     <nav id="nav" class="nav" aria-label="<?= et('Main menu') ?>">
@@ -70,11 +77,6 @@ $fonts = ['en' => '', 'te' => '&family=Noto+Sans+Telugu:wght@400;600;700', 'hi' 
     </nav>
 
     <div class="header-tools">
-      <div class="langs" role="group" aria-label="<?= et('Language') ?>">
-        <?php foreach (LANGS as $code => $l): ?>
-          <a href="<?= e(url($page['path'], $code)) ?>" hreflang="<?= $code ?>" lang="<?= $code ?>" title="<?= e($l['label']) ?>"<?= $code === $L ? ' aria-current="true"' : '' ?>><?= e($l['short']) ?></a>
-        <?php endforeach; ?>
-      </div>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="<?= et('Menu') ?>"><span></span></button>
     </div>
   </div>

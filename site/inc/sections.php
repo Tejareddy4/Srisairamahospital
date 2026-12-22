@@ -27,6 +27,23 @@ function quick_actions(): void { ?>
     </div>
 <?php }
 
+// Navy brand panel — stand-in for real hospital photos until they are supplied.
+function brand_panel(): void { ?>
+    <div class="brand-panel">
+      <div class="bp-head">
+        <img src="/assets/img/logo.webp" width="64" height="76" alt="" loading="lazy">
+        <div><strong><?= et('Sri Sai Rama Hospital') ?></strong><small><?= icon('shield') ?><?= et('NABH accredited hospital') ?></small></div>
+      </div>
+      <dl class="bp-stats">
+        <div><dt><?= STATS['years'] ?>+</dt><dd><?= et('Years of care') ?></dd></div>
+        <div><dt><?= number_format(STATS['patients']) ?>+</dt><dd><?= et('Patients every month') ?></dd></div>
+        <div><dt><?= STATS['insurers'] ?>+</dt><dd><?= et('Insurance partners') ?></dd></div>
+        <div><dt>24×7</dt><dd><?= et('Emergency care') ?></dd></div>
+      </dl>
+      <a class="bp-call" href="tel:<?= PHONE_RAW ?>"><?= icon('phone') ?><span><small><?= et('24×7 emergency line') ?></small><strong><?= PHONE ?></strong></span></a>
+    </div>
+<?php }
+
 function steps(): void { ?>
     <ol class="steps">
       <li><span>1</span><div><strong><?= et('Choose a department') ?></strong><p><?= et('Pick a service or tell us your symptoms.') ?></p></div></li>

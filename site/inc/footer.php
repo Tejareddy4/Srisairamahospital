@@ -18,7 +18,7 @@
     <div class="footer-about">
       <a class="brand brand-light" href="<?= url('/') ?>">
         <img src="/assets/img/logo.webp" width="44" height="52" alt="" loading="lazy">
-        <span><strong><?= et('Sri Sai Rama') ?></strong><small><?= et('Hospital · Rajahmundry') ?></small></span>
+        <span><strong><?= et('Sri Sai Rama Hospital') ?></strong><small><?= et('Rajahmundry') ?></small></span>
       </a>
       <p><?= et('NABH accredited multispeciality hospital in Rajahmundry, East Godavari — safe, ethical and affordable care with 24×7 emergency services.') ?></p>
       <img src="/assets/img/nabh.webp" width="64" height="64" alt="<?= et('NABH accredited hospital') ?>" loading="lazy">

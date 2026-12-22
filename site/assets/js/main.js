@@ -10,7 +10,14 @@
   btn?.addEventListener('click', () => {
     const open = btn.getAttribute('aria-expanded') !== 'true';
     btn.setAttribute('aria-expanded', open);
+    // Start the panel at the header's real bottom edge (the top bar scrolls away).
+    if (open) nav.style.top = $('.header').getBoundingClientRect().bottom + 'px';
     nav.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  // Close the menu when growing to desktop, so the page never stays scroll-locked.
+  matchMedia('(min-width: 1000px)').addEventListener('change', (m) => {
+    if (m.matches && nav?.classList.contains('open')) btn.click();
   });
 
   // WhatsApp popup
