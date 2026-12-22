@@ -12,9 +12,14 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 
-# Block internals
-RewriteRule ^(inc|cache|lang)(/|$) - [F,L]
-RewriteRule ^config\.php$ - [F,L]
+# Block internals. The repo root is the web root (Hostinger Git auto-deploy),
+# so also hide dotfiles (.git, .gitignore, .hostinger), repo docs and the
+# local-only _crawl folder. /.well-known stays reachable for SSL validation.
+RewriteRule ^(inc|cache|lang|_crawl)(/|$) - [F,L]
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule ^(config\.php|README\.md|composer\.(json|lock))$ - [F,L]
+# Old Git deploys published the site under /site/: send those URLs home
+RewriteRule ^site/(.*)$ /$1 [R=301,L]
 
 # 301s from old WordPress URLs (keeps existing Google rankings)
 RewriteRule ^service/?$ /services/ [R=301,L]
