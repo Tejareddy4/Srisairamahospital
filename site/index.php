@@ -54,9 +54,7 @@ $doc = DOCTORS[0];
 
 <section class="section alt">
   <div class="wrap split">
-    <div class="photo-stack">
-      <?= img('care-team', t('Doctors and care team at Sri Sai Rama Hospital Rajahmundry'), '(min-width: 960px) 45vw, 100vw') ?>
-    </div>
+    <div><?php brand_panel(); ?></div>
     <div>
       <p class="eyebrow"><?= et('Why Sri Sai Rama Hospital') ?></p>
       <h2><?= et('Advanced care. Personal touch.') ?></h2>

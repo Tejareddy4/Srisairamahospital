@@ -21,7 +21,7 @@ $tiles = [
 ?>
 <section class="section">
   <div class="wrap split">
-    <div><?= img('doctor-portrait', t('Doctor at Sri Sai Rama Hospital Rajahmundry'), '(min-width: 960px) 45vw, 100vw', false, 'rounded') ?></div>
+    <div><?php brand_panel(); ?></div>
     <div>
       <p class="eyebrow"><?= et('Who we are') ?></p>
       <h2><?= et('A trusted multispeciality hospital in Rajahmundry') ?></h2>
