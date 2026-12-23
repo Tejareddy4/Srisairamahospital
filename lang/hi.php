@@ -443,4 +443,13 @@ return [
     'Ramachandrapuram' => 'रामचंद्रपुरम',
     'Peddapuram' => 'पेद्दापुरम',
     'Kakinada' => 'काकिनाडा',
+
+    // ---- appointment form ----
+    'Request received. Our team will call you to confirm. Reference number:' => 'आपका अनुरोध मिल गया है। पुष्टि के लिए हमारी टीम आपको कॉल करेगी। रेफ़रेंस नंबर:',
+    'We could not save your request online. Please send it on WhatsApp or call us.' => 'हम आपका अनुरोध ऑनलाइन सेव नहीं कर सके। कृपया इसे WhatsApp पर भेजें या हमें कॉल करें।',
+    'Too many requests. Please call us instead.' => 'बहुत अधिक अनुरोध हो गए हैं। कृपया हमें कॉल करें।',
+    'Please check the highlighted fields.' => 'कृपया चिह्नित फ़ील्ड जाँचें।',
+    'Request appointment' => 'अपॉइंटमेंट का अनुरोध करें',
+    'We use these details only to arrange your appointment.' => 'इन विवरणों का उपयोग केवल आपका अपॉइंटमेंट तय करने के लिए होगा।',
+    'Fill the form — your request reaches our team.' => 'फ़ॉर्म भरें — आपका अनुरोध हमारी टीम तक पहुँचता है।',
 ];

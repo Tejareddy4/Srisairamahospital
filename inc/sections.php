@@ -47,7 +47,7 @@ function brand_panel(): void { ?>
 function steps(): void { ?>
     <ol class="steps">
       <li><span>1</span><div><strong><?= et('Choose a department') ?></strong><p><?= et('Pick a service or tell us your symptoms.') ?></p></div></li>
-      <li><span>2</span><div><strong><?= et('Send your details') ?></strong><p><?= et('Fill the form — it opens WhatsApp with your request ready.') ?></p></div></li>
+      <li><span>2</span><div><strong><?= et('Send your details') ?></strong><p><?= et('Fill the form — your request reaches our team.') ?></p></div></li>
       <li><span>3</span><div><strong><?= et('Get confirmation') ?></strong><p><?= et('Our team confirms your time slot within minutes.') ?></p></div></li>
     </ol>
 <?php }
@@ -101,24 +101,34 @@ function reviews_block(): void {
     </section>
 <?php }
 
-// Appointment form: opens WhatsApp with a prefilled message — no patient data stored on the server.
-// FORMS TBD: replace data-wa-appointment with a POST handler + email/CRM once the team decides.
+// Appointment form: saved through /api/appointment.php. If saving fails, the page offers WhatsApp instead.
 function appointment_form(string $preselect = ''): void { ?>
-    <form class="form" id="appointment" data-wa-appointment novalidate
+    <form class="form" id="appointment" action="/api/appointment.php" method="post" data-appointment novalidate
           data-l-title="<?= et('Appointment request — Sri Sai Rama Hospital') ?>" data-l-name="<?= et('Name') ?>" data-l-phone="<?= et('Mobile') ?>"
-          data-l-dept="<?= et('Department') ?>" data-l-date="<?= et('Preferred date') ?>" data-l-msg="<?= et('Message') ?>">
+          data-l-dept="<?= et('Department') ?>" data-l-date="<?= et('Preferred date') ?>" data-l-msg="<?= et('Message') ?>"
+          data-m-ok="<?= et('Request received. Our team will call you to confirm. Reference number:') ?>"
+          data-m-fail="<?= et('We could not save your request online. Please send it on WhatsApp or call us.') ?>"
+          data-m-busy="<?= et('Too many requests. Please call us instead.') ?>"
+          data-m-check="<?= et('Please check the highlighted fields.') ?>">
+      <input type="hidden" name="lang" value="<?= lang() ?>">
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <h3 class="form-title field-full"><?= et('Request an appointment') ?></h3>
       <div class="field"><label for="f-name"><?= et('Full name') ?> *</label><input id="f-name" name="name" autocomplete="name" required></div>
       <div class="field"><label for="f-phone"><?= et('Mobile number') ?> *</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+\s\-]{10,15}" required></div>
       <div class="field"><label for="f-dept"><?= et('Department') ?></label>
         <select id="f-dept" name="department">
           <option value=""><?= et('Not sure / General') ?></option>
-          <?php foreach (SERVICES as $slug => $s): ?><option<?= $slug === $preselect ? ' selected' : '' ?>><?= et($s['name']) ?></option><?php endforeach; ?>
+          <?php foreach (SERVICES as $slug => $s): ?><option value="<?= $slug ?>"<?= $slug === $preselect ? ' selected' : '' ?>><?= et($s['name']) ?></option><?php endforeach; ?>
         </select>
       </div>
       <div class="field"><label for="f-date"><?= et('Preferred date') ?></label><input id="f-date" name="date" type="date" min="<?= date('Y-m-d') ?>"></div>
       <div class="field field-full"><label for="f-msg"><?= et('Symptoms / message') ?></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
-      <button class="btn btn-wa field-full" type="submit"><?= icon('whatsapp') ?><?= et('Send request on WhatsApp') ?></button>
+      <button class="btn btn-accent field-full" type="submit"><?= icon('calendar') ?><?= et('Request appointment') ?></button>
+      <p class="form-note field-full"><?= et('We use these details only to arrange your appointment.') ?></p>
+      <div class="form-status field-full" role="status" hidden>
+        <p></p>
+        <a class="btn btn-wa" href="<?= e(wa_link()) ?>" target="_blank" rel="noopener"><?= icon('whatsapp') ?><?= et('Send on WhatsApp') ?></a>
+      </div>
       <p class="form-note field-full"><?= et('Prefer a call?') ?> <a href="tel:<?= PHONE_RAW ?>"><?= PHONE ?></a></p>
     </form>
 <?php }

@@ -169,6 +169,9 @@ a.tb-info:hover { color: #fff; }
 .q-red small { color: #ffe0de; }
 .q:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
 
+/* Phones: quick actions sit under the buttons, above the photo */
+.hero-in > .quick { margin: 0; }
+
 /* Trust band */
 .trust { background: #fff; border-bottom: 1px solid var(--line); padding: 2rem 0; }
 .trust-in { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem .75rem; text-align: center; }
@@ -300,6 +303,14 @@ a.tb-info:hover { color: #fff; }
 .field input[aria-invalid="true"] { border-color: var(--red); background: #fff5f5; }
 .form-note { margin: 0; font-size: .9rem; color: var(--muted); text-align: center; }
 
+.hp { position: absolute; left: -999rem; }
+.form-status { background: #fff5f5; border: 1px solid #f1c4c0; border-radius: var(--r-sm); padding: .875rem 1rem; text-align: center; }
+.form-status.ok { background: #effaf3; border-color: #bfe6cd; }
+.form-status p { margin: 0; font-weight: 600; color: var(--navy); }
+.form-status .btn { margin-top: .75rem; }
+.form-status[hidden], .form-status .btn[hidden] { display: none; }
+.form button:disabled { opacity: .6; cursor: wait; }
+
 /* Contact */
 .contact-tiles { display: grid; gap: .75rem; }
 .ctile { display: grid; grid-template-columns: auto 1fr; column-gap: .875rem; align-items: center; background: #fff; border: 1px solid var(--line);
@@ -391,6 +402,7 @@ a, button, .dept, .q, .pkg, .tile, .ctile { transition-timing-function: ease; }
 /* Large tablets: side-by-side hero and feature blocks instead of one long column */
 @media (min-width: 768px) {
   .hero-in { grid-template-columns: 1.1fr .9fr; align-items: center; gap: 2rem; }
+  .hero-in > .quick { order: 1; grid-column: 1 / -1; margin-bottom: 1.25rem; }
   .hero-media { width: min(21.25rem, 100%); }
   .hero h1 { font-size: clamp(2.5rem, 5.4vw, 3.4rem); }
   .fc-1 { left: -6%; }
@@ -430,7 +442,7 @@ a, button, .dept, .q, .pkg, .tile, .ctile { transition-timing-function: ease; }
   /* Photo also shrinks with window height, so the quick actions stay in view on laptops */
   .hero-media { width: min(100%, clamp(18rem, (100svh - 20rem) * .77, 26.25rem)); }
   .fc-1 { left: -12%; }
-  .quick { margin-top: clamp(1.25rem, 3svh, 2.5rem); }
+  .hero-in > .quick { margin-top: 0; }
   .cta-actions { flex-wrap: nowrap; }
   .cta-actions .btn { flex: 0 0 auto; }
   .split { grid-template-columns: 1fr 1fr; gap: 4rem; }

@@ -1,4 +1,4 @@
-// Menu, WhatsApp popup, appointment form -> WhatsApp. No dependencies.
+// Menu, WhatsApp popup, appointment form. No dependencies.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -40,26 +40,53 @@
     if (msg) { openWa(msg); e.target.reset(); }
   });
 
-  // Appointment forms -> WhatsApp message
-  $$('[data-wa-appointment]').forEach((form) => form.addEventListener('submit', (e) => {
+  // Appointment forms: save on the server; offer WhatsApp as an extra (or as the fallback if saving fails)
+  $$('[data-appointment]').forEach((form) => form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    let ok = true;
-    $$('input[required]', form).forEach((i) => {
-      const bad = !i.checkValidity() || !i.value.trim();
-      i.setAttribute('aria-invalid', bad);
-      if (bad && ok) { i.focus(); ok = false; }
+    const f = form.elements, l = form.dataset; // texts are translated server-side (data-l-*, data-m-*)
+    const status = $('.form-status', form), note = $('p', status), waLink = $('a', status);
+    const submit = $('button[type="submit"]', form);
+    const mark = (name, bad) => f[name].setAttribute('aria-invalid', bad);
+    const show = (text, ok, withWa) => {
+      note.textContent = text;
+      status.classList.toggle('ok', ok);
+      waLink.hidden = !withWa;
+      status.hidden = false;
+      status.scrollIntoView({ block: 'center' });
+    };
+
+    let first = null;
+    ['name', 'phone', 'date'].forEach((n) => {
+      const i = f[n], bad = !i.checkValidity() || (i.required && !i.value.trim());
+      mark(n, bad);
+      if (bad) first ||= i;
     });
-    if (!ok) return;
-    const f = form.elements, l = form.dataset; // labels are translated server-side (data-l-*)
-    const lines = [
+    if (first) { first.focus(); show(l.mCheck, false, false); return; }
+
+    const dept = f.department.value && f.department.selectedOptions[0].text;
+    waLink.href = waUrl([
       l.lTitle,
       `${l.lName}: ${f.name.value.trim()}`,
       `${l.lPhone}: ${f.phone.value.trim()}`,
-      f.department.value && `${l.lDept}: ${f.department.value}`,
+      dept && `${l.lDept}: ${dept}`,
       f.date.value && `${l.lDate}: ${f.date.value}`,
       f.message.value.trim() && `${l.lMsg}: ${f.message.value.trim()}`,
-    ].filter(Boolean);
-    openWa(lines.join('\n'));
+    ].filter(Boolean).join('\n'));
+
+    submit.disabled = true;
+    status.hidden = true;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), signal: AbortSignal.timeout?.(10000) });
+      const data = await res.json();
+      if (res.ok && data.ok) { form.reset(); show(`${l.mOk} ${data.ref}`, true, true); }
+      else if (res.status === 422) { data.fields.forEach((n) => mark(n, true)); show(l.mCheck, false, false); }
+      else if (res.status === 429) show(l.mBusy, false, true);
+      else show(l.mFail, false, true);
+    } catch {
+      show(l.mFail, false, true);
+    } finally {
+      submit.disabled = false;
+    }
   }));
 
   // Gentle fade-up for sections as they scroll into view. Added from JS so content stays visible without it.
