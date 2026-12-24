@@ -21,7 +21,7 @@ $fonts = ['en' => '', 'te' => '&family=Noto+Sans+Telugu:wght@400;600;700', 'hi' 
 <link rel="alternate" hreflang="x-default" href="<?= e(abs_url($page['path'])) ?>">
 <?php else: ?><meta name="robots" content="noindex, follow">
 <?php endif; ?>
-<meta name="theme-color" content="#0a2a5e">
+<meta name="theme-color" content="#12355b">
 <meta name="geo.region" content="IN-AP">
 <meta name="geo.placename" content="Rajahmundry, East Godavari">
 <meta property="og:type" content="website">
