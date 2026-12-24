@@ -20,6 +20,7 @@ $doc = DOCTORS[0];
         <a class="btn btn-outline" href="tel:<?= PHONE_RAW ?>"><?= icon('phone') ?><?= et('Call Now') ?></a>
       </div>
     </div>
+    <?php quick_actions(); ?>
     <div class="hero-media">
       <div class="hero-blob"></div>
       <?= img($doc['img'], t($doc['name']) . ' — ' . t('General Physician in Rajahmundry'), '(min-width: 960px) 36vw, 70vw', false) ?>
@@ -27,7 +28,6 @@ $doc = DOCTORS[0];
       <div class="float-card fc-2"><?= icon('doctor') ?><span><strong><?= et('Dr. Rajasekhar Reddy') ?></strong><small>MBBS, MD</small></span></div>
     </div>
   </div>
-  <div class="wrap"><?php quick_actions(); ?></div>
 </section>
 
 <section class="trust">

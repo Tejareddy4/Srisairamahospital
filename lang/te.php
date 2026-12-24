@@ -443,6 +443,14 @@ return [
     'Ramachandrapuram' => 'రామచంద్రపురం',
     'Peddapuram' => 'పెద్దాపురం',
     'Kakinada' => 'కాకినాడ',
+
+    // ---- appointment form ----
+    'Request received. Our team will call you to confirm. Reference number:' => 'మీ అభ్యర్థన అందింది. నిర్ధారించడానికి మా బృందం మీకు కాల్ చేస్తుంది. రిఫరెన్స్ నంబర్:',
+    'We could not save your request online. Please send it on WhatsApp or call us.' => 'మీ అభ్యర్థనను ఆన్‌లైన్‌లో సేవ్ చేయలేకపోయాము. దయచేసి WhatsAppలో పంపండి లేదా మాకు కాల్ చేయండి.',
+    'Too many requests. Please call us instead.' => 'చాలా ఎక్కువ అభ్యర్థనలు వచ్చాయి. దయచేసి మాకు కాల్ చేయండి.',
+    'Please check the highlighted fields.' => 'దయచేసి గుర్తించిన ఫీల్డ్‌లను సరిచూడండి.',
+    'Request appointment' => 'అపాయింట్‌మెంట్ కోరండి',
+    'Fill the form — your request reaches our team.' => 'ఫారం నింపండి — మీ అభ్యర్థన మా బృందానికి చేరుతుంది.',
     // Corporate pages
     'Patient Rights' => 'రోగి హక్కులు',
     'Careers' => 'ఉద్యోగాలు',

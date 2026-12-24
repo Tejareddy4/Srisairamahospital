@@ -8,10 +8,9 @@ const SITE_URL  = 'https://srisairamahospital.com';   // no trailing slash
 const SITE_NAME = 'Sri Sai Rama Hospital';
 const PHONE     = '+91 88852 50163';
 const PHONE_RAW = '+918885250163';
-const WHATSAPP  = '918885250163';                     // digits only, country code first. VERIFY this number is on WhatsApp.
+const WHATSAPP  = '918885250163';                     // digits only, country code first.
 const EMAIL     = 'srisairamahospitalrjy@gmail.com';
 
-// TODO VERIFY: taken from Star Health network-hospital listing. Old site showed a theme placeholder.
 const ADDRESS = [
     'street'   => 'D.No 75-8-12, A.V. Apparao Road',
     'city'     => 'Rajahmundry',
