@@ -37,6 +37,8 @@
         <?php foreach (NAV as [$label, $href]): ?><li><a href="<?= url($href) ?>"><?= et($label) ?></a></li><?php endforeach; ?>
         <li><a href="<?= url('/faqs/') ?>"><?= et('FAQs') ?></a></li>
         <li><a href="<?= url('/contact-us/') ?>#appointment"><?= et('Book Appointment') ?></a></li>
+        <li><a href="<?= url('/patient-rights/') ?>"><?= et('Patient Rights') ?></a></li>
+        <li><a href="<?= url('/careers/') ?>"><?= et('Careers') ?></a></li>
       </ul>
     </div>
     <div>
@@ -58,7 +60,7 @@
   </div>
   <div class="wrap copy">
     <span>© <?= date('Y') ?> <?= et('Sri Sai Rama Hospital') ?>, <?= et('Rajahmundry') ?>.</span>
-    <a href="/sitemap.xml"><?= et('Sitemap') ?></a>
+    <span class="legal"><a href="<?= url('/privacy-policy/') ?>"><?= et('Privacy Policy') ?></a> · <a href="<?= url('/terms/') ?>"><?= et('Terms of Use') ?></a> · <a href="/sitemap.xml"><?= et('Sitemap') ?></a></span>
   </div>
 </footer>
 
