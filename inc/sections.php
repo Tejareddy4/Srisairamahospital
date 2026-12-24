@@ -69,6 +69,31 @@ function doc_body(array $doc, string $updated = ''): void { ?>
     </section>
 <?php }
 
+// Patient journey: how someone finds us, connects, books, visits and follows up.
+function journey(): void {
+    $steps = [
+        ['pin', 'Find us', 'Search “hospital in Rajahmundry” on Google, or hear about us from family and friends.', []],
+        ['whatsapp', 'Connect your way', 'Call or WhatsApp us — any time, day or night.', array_filter([
+            ['tel:' . PHONE_RAW, 'phone', 'Call'],
+            [wa_link(), 'whatsapp', 'WhatsApp Us'],
+            VOICE_URL ? [VOICE_URL, 'mic', 'Talk to our voice assistant'] : null,
+        ])],
+        ['calendar', 'Book in minutes', 'Choose a department and a time. Our desk confirms your slot quickly.', [[url('/contact-us/') . '#appointment', 'calendar', 'Book Appointment']]],
+        ['doctor', 'Visit and treatment', 'NABH-accredited care, diagnostics and cashless insurance under one roof.', [[url('/services/'), 'arrow', 'All services']]],
+        ['star', 'Follow-up and feedback', 'Reports and reminders on WhatsApp. Happy with your care? Leave us a Google review.', [[review_link(), 'star', 'Write a Google review']]],
+    ]; ?>
+    <ol class="journey">
+      <?php foreach ($steps as $i => [$ic, $title, $text, $links]): ?>
+        <li>
+          <span class="j-ic"><?= icon($ic) ?><b><?= $i + 1 ?></b></span>
+          <strong><?= et($title) ?></strong>
+          <p><?= et($text) ?></p>
+          <?php if ($links): ?><p class="j-links"><?php foreach ($links as [$href, $lic, $label]): ?><a href="<?= e($href) ?>"<?= str_starts_with($href, 'http') ? ' target="_blank" rel="noopener"' : '' ?>><?= icon($lic) ?><?= et($label) ?></a><?php endforeach; ?></p><?php endif; ?>
+        </li>
+      <?php endforeach; ?>
+    </ol>
+<?php }
+
 function packages_grid(): void { ?>
     <div class="packages">
       <?php foreach (PACKAGES as $p): $feat = !empty($p['featured']); ?>

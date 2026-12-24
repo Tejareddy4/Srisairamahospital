@@ -474,3 +474,27 @@ a, button, .dept, .q, .pkg, .tile, .ctile { transition-timing-function: ease; }
 .doc ul { padding-left: 1.25rem; margin: 0 0 1rem; }
 .doc li { margin: .35rem 0; }
 .doc a { overflow-wrap: anywhere; }
+
+/* Patient journey band (homepage) */
+.journey-band { background: var(--navy); color: #dbe6f2; }
+.journey-band h2 { color: #fff; }
+.journey-band .eyebrow { color: #9cc3ea; }
+.journey-band .lead { color: #c6d6e8; max-width: 640px; }
+.journey { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
+.journey li { position: relative; background: var(--navy-2); border: 1px solid rgba(255,255,255,.08); border-radius: var(--r); padding: 18px 18px 18px 76px; }
+.journey li:not(:last-child)::after { content: ""; position: absolute; left: 37px; top: 70px; bottom: -16px; width: 2px; background: rgba(255,255,255,.18); }
+.j-ic { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: var(--blue); display: grid; place-items: center; }
+.j-ic .ic { width: 22px; height: 22px; }
+.j-ic b { position: absolute; top: -4px; right: -4px; width: 20px; height: 20px; border-radius: 50%; background: var(--blue); color: #fff; font-size: .72rem; display: grid; place-items: center; border: 2px solid var(--navy-2); }
+.journey strong { color: #fff; display: block; font-size: 1.05rem; }
+.journey p { margin: 4px 0 0; font-size: .93rem; color: #c6d6e8; }
+.j-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px !important; }
+.j-links a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.1); color: #fff; font-size: .85rem; font-weight: 600; text-decoration: none; transition: background .2s; }
+.j-links a:hover { background: rgba(255,255,255,.2); }
+.j-links .ic { width: 15px; height: 15px; }
+@media (min-width: 1000px) {
+  .journey { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .journey li { padding: 72px 16px 18px; display: flex; flex-direction: column; }
+  .journey li:not(:last-child)::after { left: calc(16px + 44px); right: -16px; top: 37px; bottom: auto; width: auto; height: 2px; }
+  .j-links { margin-top: auto !important; padding-top: 12px; }
+}

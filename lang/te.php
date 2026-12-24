@@ -471,4 +471,18 @@ return [
     'Email your CV with the role in the subject line. We contact shortlisted candidates.' => 'సబ్జెక్ట్‌లో పోస్టు పేరుతో మీ CVని ఈమెయిల్ చేయండి. ఎంపికైన అభ్యర్థులను మేము సంప్రదిస్తాము.',
     'Email your CV' => 'CV ఈమెయిల్ చేయండి',
     'As a NABH accredited hospital, we respect every patient\'s rights and ask for your help in keeping care safe.' => 'NABH గుర్తింపు పొందిన హాస్పిటల్‌గా, ప్రతి రోగి హక్కులను గౌరవిస్తాము; సురక్షిత వైద్యం కోసం మీ సహకారం కోరుతున్నాము.',
+    // Patient journey
+    'Your care journey' => 'మీ చికిత్స ప్రయాణం',
+    'From first search to recovery — we stay connected' => 'మొదటి వెతుకులాట నుంచి కోలుకునే వరకు — మేము మీతోనే',
+    'However you reach us, one team answers, books and follows up.' => 'మీరు ఏ విధంగా సంప్రదించినా, ఒకే బృందం స్పందిస్తుంది, బుక్ చేస్తుంది, ఫాలో-అప్ చేస్తుంది.',
+    'Find us' => 'మమ్మల్ని కనుగొనండి',
+    'Search “hospital in Rajahmundry” on Google, or hear about us from family and friends.' => 'Googleలో “రాజమండ్రిలో హాస్పిటల్” అని వెతకండి, లేదా కుటుంబం, స్నేహితుల ద్వారా తెలుసుకోండి.',
+    'Connect your way' => 'మీకు నచ్చిన విధంగా సంప్రదించండి',
+    'Call or WhatsApp us — any time, day or night.' => 'కాల్ లేదా WhatsApp చేయండి — పగలు, రాత్రి ఎప్పుడైనా.',
+    'Book in minutes' => 'నిమిషాల్లో బుకింగ్',
+    'Choose a department and a time. Our desk confirms your slot quickly.' => 'విభాగం, సమయం ఎంచుకోండి. మా డెస్క్ త్వరగా మీ స్లాట్‌ను నిర్ధారిస్తుంది.',
+    'Visit and treatment' => 'సందర్శన & చికిత్స',
+    'NABH-accredited care, diagnostics and cashless insurance under one roof.' => 'NABH గుర్తింపు పొందిన వైద్యం, డయాగ్నస్టిక్స్, క్యాష్‌లెస్ ఇన్సూరెన్స్ — అన్నీ ఒకే చోట.',
+    'Follow-up and feedback' => 'ఫాలో-అప్ & అభిప్రాయం',
+    'Reports and reminders on WhatsApp. Happy with your care? Leave us a Google review.' => 'రిపోర్టులు, రిమైండర్లు WhatsAppలో. మా సేవ నచ్చిందా? Googleలో రివ్యూ ఇవ్వండి.',
 ];

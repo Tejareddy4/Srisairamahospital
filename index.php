@@ -70,6 +70,15 @@ $doc = DOCTORS[0];
   </div>
 </section>
 
+<section class="section journey-band">
+  <div class="wrap">
+    <p class="eyebrow"><?= et('Your care journey') ?></p>
+    <h2><?= et('From first search to recovery — we stay connected') ?></h2>
+    <p class="lead"><?= et('However you reach us, one team answers, books and follows up.') ?></p>
+    <?php journey(); ?>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap doc-feature">
     <div class="doc-photo"><?= img($doc['img'], t($doc['name']) . ' — ' . t($doc['role']), '(min-width: 960px) 30vw, 70vw') ?></div>

@@ -471,4 +471,18 @@ return [
     'Email your CV with the role in the subject line. We contact shortlisted candidates.' => 'विषय में पद का नाम लिखकर अपना CV ईमेल करें। चयनित उम्मीदवारों से हम संपर्क करेंगे।',
     'Email your CV' => 'CV ईमेल करें',
     'As a NABH accredited hospital, we respect every patient\'s rights and ask for your help in keeping care safe.' => 'NABH मान्यता प्राप्त अस्पताल के रूप में हम हर मरीज़ के अधिकारों का सम्मान करते हैं और सुरक्षित इलाज में आपका सहयोग चाहते हैं।',
+    // Patient journey
+    'Your care journey' => 'आपकी उपचार यात्रा',
+    'From first search to recovery — we stay connected' => 'पहली खोज से स्वस्थ होने तक — हम आपके साथ',
+    'However you reach us, one team answers, books and follows up.' => 'आप किसी भी तरह संपर्क करें, एक ही टीम जवाब देती है, बुकिंग करती है और फ़ॉलो-अप करती है।',
+    'Find us' => 'हमें खोजें',
+    'Search “hospital in Rajahmundry” on Google, or hear about us from family and friends.' => 'Google पर “राजमुंदरी में अस्पताल” खोजें, या परिवार और दोस्तों से हमारे बारे में जानें।',
+    'Connect your way' => 'अपने तरीके से संपर्क करें',
+    'Call or WhatsApp us — any time, day or night.' => 'कॉल या WhatsApp करें — दिन हो या रात, कभी भी।',
+    'Book in minutes' => 'मिनटों में बुकिंग',
+    'Choose a department and a time. Our desk confirms your slot quickly.' => 'विभाग और समय चुनें। हमारा डेस्क जल्दी आपका स्लॉट पक्का करता है।',
+    'Visit and treatment' => 'विज़िट और इलाज',
+    'NABH-accredited care, diagnostics and cashless insurance under one roof.' => 'NABH मान्यता प्राप्त देखभाल, डायग्नोस्टिक्स और कैशलेस बीमा — सब एक ही छत के नीचे।',
+    'Follow-up and feedback' => 'फ़ॉलो-अप और फ़ीडबैक',
+    'Reports and reminders on WhatsApp. Happy with your care? Leave us a Google review.' => 'रिपोर्ट और रिमाइंडर WhatsApp पर। हमारी सेवा पसंद आई? Google पर रिव्यू दें।',
 ];
