@@ -468,3 +468,9 @@ a, button, .dept, .q, .pkg, .tile, .ctile { transition-timing-function: ease; }
   .nav-cta { padding: .625rem .875rem; font-size: .9rem; }
   .brand strong { font-size: 1rem; }
 }
+
+/* Long-form pages: privacy, terms, patient rights */
+.doc h2 { font-size: clamp(1.15rem, 3.5vw, 1.45rem); margin-top: 2rem; }
+.doc ul { padding-left: 1.25rem; margin: 0 0 1rem; }
+.doc li { margin: .35rem 0; }
+.doc a { overflow-wrap: anywhere; }

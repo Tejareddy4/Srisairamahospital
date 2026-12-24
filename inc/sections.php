@@ -52,6 +52,23 @@ function steps(): void { ?>
     </ol>
 <?php }
 
+// Long-form pages (policies, rights). $doc = [[heading, [paragraph | [list items]]], ...].
+// Strings are trusted HTML written in the page file. English only: marked lang="en" on /te/ and /hi/.
+function doc_body(array $doc, string $updated = ''): void { ?>
+    <section class="section">
+      <div class="wrap narrow doc"<?= lang() === 'en' ? '' : ' lang="en"' ?>>
+        <?php if ($updated): ?><p class="muted">Last updated: <?= e($updated) ?></p><?php endif; ?>
+        <?php foreach ($doc as [$h, $blocks]): ?>
+          <h2><?= e($h) ?></h2>
+          <?php foreach ($blocks as $b): ?>
+            <?php if (is_array($b)): ?><ul><?php foreach ($b as $li): ?><li><?= $li ?></li><?php endforeach; ?></ul>
+            <?php else: ?><p><?= $b ?></p><?php endif; ?>
+          <?php endforeach; ?>
+        <?php endforeach; ?>
+      </div>
+    </section>
+<?php }
+
 function packages_grid(): void { ?>
     <div class="packages">
       <?php foreach (PACKAGES as $p): $feat = !empty($p['featured']); ?>
@@ -124,12 +141,12 @@ function appointment_form(string $preselect = ''): void { ?>
       <div class="field"><label for="f-date"><?= et('Preferred date') ?></label><input id="f-date" name="date" type="date" min="<?= date('Y-m-d') ?>"></div>
       <div class="field field-full"><label for="f-msg"><?= et('Symptoms / message') ?></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
       <button class="btn btn-accent field-full" type="submit"><?= icon('calendar') ?><?= et('Request appointment') ?></button>
-      <p class="form-note field-full"><?= et('We use these details only to arrange your appointment.') ?></p>
       <div class="form-status field-full" role="status" hidden>
         <p></p>
         <a class="btn btn-wa" href="<?= e(wa_link()) ?>" target="_blank" rel="noopener"><?= icon('whatsapp') ?><?= et('Send on WhatsApp') ?></a>
       </div>
       <p class="form-note field-full"><?= et('Prefer a call?') ?> <a href="tel:<?= PHONE_RAW ?>"><?= PHONE ?></a></p>
+      <p class="form-note field-full"><?= et('We use your details only to arrange your appointment.') ?> <a href="<?= url('/privacy-policy/') ?>"><?= et('Privacy Policy') ?></a></p>
     </form>
 <?php }
 
